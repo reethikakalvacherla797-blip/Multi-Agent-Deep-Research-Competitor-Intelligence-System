@@ -126,7 +126,7 @@ Multi-Agent-Deep-Research-Competitor-Intelligence/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/reethikakalvacherla797-blip/Multi-Agent-Deep-Research-Competitor-Intelligence-System.git
 ```
 
 Navigate to the project directory:
