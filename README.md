@@ -192,15 +192,13 @@ The application will open in your browser.
 **Input:**
 
 ```text
-Analyze the AI industry and identify the major
-competitors of OpenAI.
+Analyze the AI industry and identify the major competitors of OpenAI.
 ```
 
 **Research Focus:**
 
 ```text
-Products, pricing, target customers, strengths,
-weaknesses, and recent developments.
+Products, pricing, target customers, strengths, weaknesses, and recent developments.
 ```
 
 **Expected Output:**
@@ -232,4 +230,3 @@ weaknesses, and recent developments.
 
 
 
-**Note:** This is an educational research prototype. Research accuracy, source availability, and analysis quality depend on the connected APIs, retrieved information, and underlying LLM.
